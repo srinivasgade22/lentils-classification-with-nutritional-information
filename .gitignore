@@ -1,0 +1,24 @@
+# Datasets
+my_dataset/
+my_dataset_split/
+
+# Large trained models
+*.h5
+*.keras
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model/output HTML files
+*.html
+
+# Personal documents
+*.docx
+*.pdf
